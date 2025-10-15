@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Posts on Blog Lập trình Mạng</title>
+    <link>http://localhost:1313/blog/posts/</link>
+    <description>Recent content in Posts on Blog Lập trình Mạng</description>
+    <generator>Hugo -- 0.151.0</generator>
+    <language>vi</language>
+    <lastBuildDate>Wed, 08 Oct 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/blog/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Giới thiệu lập trình mạng với Java</title>
+      <link>http://localhost:1313/blog/posts/java/gioi-thieu-java-mang/</link>
+      <pubDate>Wed, 08 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/blog/posts/java/gioi-thieu-java-mang/</guid>
+      <description>&lt;h1 id=&#34;giới-thiệu-lập-trình-mạng-với-java&#34;&gt;Giới thiệu lập trình mạng với Java&lt;/h1&gt;
+&lt;p&gt;Lập trình mạng cho phép các ứng dụng giao tiếp với nhau thông qua mạng máy tính. Trong Java, chúng ta có các công cụ mạnh mẽ để xây dựng các ứng dụng mạng như client-server, dịch vụ web, và các giao thức tùy chỉnh.&lt;/p&gt;
+&lt;h2 id=&#34;1-socket-programming&#34;&gt;1. Socket Programming&lt;/h2&gt;
+&lt;p&gt;Socket là điểm cuối của kết nối hai chiều giữa hai chương trình. Java cung cấp các lớp trong package &lt;code&gt;java.net&lt;/code&gt; để làm việc với socket.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

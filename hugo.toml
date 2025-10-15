@@ -1,0 +1,18 @@
+baseURL = 'https://QuangMinh02052004.github.io/blog'
+languageCode = 'vi'
+title = 'Blog Lập trình Mạng'
+theme = 'PaperMod'
+
+[params]
+  author = "Tên của bạn"
+  description = "Blog chia sẻ kiến thức về lập trình mạng"
+
+[menu]
+  [[menu.main]]
+    name = "Trang chủ"
+    url = "/"
+    weight = 10
+  [[menu.main]]
+    name = "Blog"
+    url = "/posts/"
+    weight = 20
